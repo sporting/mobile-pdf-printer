@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">PDF 隨身印</string>
+    <string name="tab_printer">印表機</string>
+    <string name="tab_history">列印紀錄</string>
+
+    <string name="hero_badge">本機離線處理・免上傳</string>
+    <string name="hero_title">加密 PDF，一鍵列印成無密碼檔</string>
+    <string name="hero_subtitle">不用回電腦開 PDF 印表機。解鎖帳單、保單或文件，自訂頁數後直接存成免密碼 PDF。</string>
+    <string name="action_pick_pdf">選擇 PDF 檔案</string>
+    <string name="action_pick_pdf_hint">支援從 LINE、Gmail、檔案管理員直接分享開啟</string>
+
+    <string name="feature_offline_title">完全離線</string>
+    <string name="feature_offline_desc">密碼與文件只在手機內處理，不連網、不留存密碼</string>
+    <string name="feature_lossless_title">無損清晰</string>
+    <string name="feature_lossless_desc">保留原始繁中文字可選取，或重繪平面化為標準 A4</string>
+    <string name="feature_quick_title">一鍵匯出</string>
+    <string name="feature_quick_desc">存到下載資料夾、另存新檔、直接分享或系統列印</string>
+
+    <string name="password_sheet_title">此 PDF 受密碼保護</string>
+    <string name="password_sheet_desc">請輸入開啟密碼以載入頁面並準備列印成無密碼 PDF</string>
+    <string name="password_input_label">文件密碼</string>
+    <string name="password_input_placeholder">輸入開啟密碼</string>
+    <string name="password_error_wrong">密碼不正確，請確認大小寫後再試一次</string>
+    <string name="action_unlock_pdf">解鎖並預覽</string>
+    <string name="action_cancel">取消</string>
+    <string name="cd_toggle_password">顯示或隱藏密碼</string>
+    <string name="cd_clear_password">清除密碼</string>
+
+    <string name="studio_title">列印預覽</string>
+    <string name="studio_change_file">更換檔案</string>
+    <string name="badge_unlocked">已解除密碼保護</string>
+    <string name="badge_restrictions_removed">已移除列印與複製限制</string>
+    <string name="badge_already_open">原本無密碼・可重印整理</string>
+
+    <string name="section_pages">頁面選擇</string>
+    <string name="action_select_all">全選</string>
+    <string name="action_select_odd">奇數頁</string>
+    <string name="action_select_even">偶數頁</string>
+    <string name="action_select_none">清空</string>
+    <string name="page_range_input_label">自訂頁碼範圍（例：1-3, 5）</string>
+    <string name="page_range_apply">套用</string>
+    <string name="page_range_invalid">頁碼格式無效，請輸入如 1-3, 5</string>
+
+    <string name="section_print_settings">印表機設定</string>
+    <string name="output_filename_label">輸出檔名</string>
+    <string name="mode_label">列印模式</string>
+    <string name="mode_lossless">無損去密（推薦）</string>
+    <string name="mode_lossless_desc">原檔結構直出，保留文字可搜尋且檔案最小</string>
+    <string name="mode_raster">列印重繪（平面化）</string>
+    <string name="mode_raster_desc">如電腦印表機重繪為圖片頁，可選 A4 與灰階省墨</string>
+    <string name="paper_size_label">紙張規格</string>
+    <string name="paper_original">原始尺寸</string>
+    <string name="paper_a4">A4 標準</string>
+    <string name="paper_letter">Letter 信紙</string>
+    <string name="color_mode_label">色彩模式</string>
+    <string name="color_full">全彩</string>
+    <string name="color_grayscale">黑白灰階</string>
+    <string name="rotation_label">頁面旋轉</string>
+
+    <string name="action_print_to_pdf">列印成無密碼 PDF</string>
+    <string name="printing_in_progress">正在產生無密碼 PDF…</string>
+
+    <string name="result_title">已輸出無密碼 PDF</string>
+    <string name="result_subtitle">新檔案已移除所有密碼限制，隨時可直接開啟與傳送</string>
+    <string name="action_save_downloads">存到「下載」資料夾</string>
+    <string name="action_save_as">另存新檔…</string>
+    <string name="action_share_pdf">分享檔案</string>
+    <string name="action_open_pdf">開啟檢視</string>
+    <string name="action_system_print">送至實體 / 系統印表機</string>
+    <string name="action_print_another">列印下一個檔案</string>
+    <string name="saved_to_downloads_msg">已儲存至「下載 / PDF隨身印」</string>
+    <string name="saved_to_custom_msg">已儲存至指定位置</string>
+
+    <string name="history_title">列印紀錄</string>
+    <string name="history_subtitle">已在本機輸出的無密碼 PDF 檔案</string>
+    <string name="history_empty_title">出紙槽目前是空的</string>
+    <string name="history_empty_desc">選擇一份加密 PDF 並完成列印後，您可在此快速再次開啟或分享。</string>
+    <string name="action_clear_history">清除紀錄</string>
+    <string name="cd_open_item">開啟此 PDF</string>
+    <string name="cd_share_item">分享此 PDF</string>
+    <string name="cd_delete_item">刪除此紀錄</string>
+    <string name="cd_hero_art">隨身 PDF 印表機插圖</string>
+    <string name="cd_empty_tray_art">空的出紙槽插圖</string>
+    <string name="cd_page_preview">PDF 頁面預覽</string>
+    <string name="cd_back">返回</string>
+
+    <string name="error_load_failed">無法讀取此 PDF，請確認檔案未損毀</string>
+    <string name="error_no_pages_selected">請至少選擇一頁再進行列印</string>
+    <string name="error_export_failed">匯出失敗，請重試</string>
+    <string name="error_no_pdf_viewer">手機上找不到可開啟 PDF 的應用程式</string>
+</resources>

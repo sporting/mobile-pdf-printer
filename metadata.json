@@ -1,0 +1,6 @@
+{
+  "name": "PDF 隨身印",
+  "description": "手機版 PDF 印表機：於本機離線解鎖加密 PDF 檔案，預覽與自訂列印設定，一鍵匯出為免密碼 PDF 檔案。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
